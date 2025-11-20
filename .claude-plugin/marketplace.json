@@ -1,0 +1,22 @@
+{
+    "name": "build-insights-logger-marketplace",
+    "owner": {
+        "name": "Nathan Onn",
+        "email": "hello@nathanonn.com"
+    },
+    "plugins": [
+        {
+            "name": "build-insights-logger",
+            "source": "./.claude/skills/build-insights-logger",
+            "description": "Automatically log meaningful insights, discoveries, and decisions during coding sessions. Capture non-trivial learnings about edge cases, design decisions, patterns, and implementation details. Activate when building complex code where institutional knowledge should be preserved. Log to .claude/insights/ and help transfer key learnings to CLAUDE.md.",
+            "version": "1.0.0",
+            "author": {
+                "name": "Nathan Onn"
+            },
+            "keywords": ["insights", "logging", "documentation", "knowledge-management", "development", "best-practices", "institutional-knowledge"],
+            "homepage": "https://github.com/nathanonn/claude-skill-build-insights-logger",
+            "repository": "https://github.com/nathanonn/claude-skill-build-insights-logger.git",
+            "license": "MIT"
+        }
+    ]
+}
